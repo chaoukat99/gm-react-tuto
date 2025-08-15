@@ -1,12 +1,12 @@
 import React from 'react'
-
+import "./css/customBootstrap.css"
 function Menu() {
   return (
     <nav className="navbar navbar-expand-lg bg-body-tertiary">
       
   <div className="container-fluid">
     <a className="navbar-brand" href="#">
-      Navbar
+    E-Shop
     </a>
     <button
       className="navbar-toggler"
@@ -22,25 +22,26 @@ function Menu() {
     <div className="collapse navbar-collapse" id="navbarNav">
       <ul className="navbar-nav">
         <li className="nav-item">
-          <a className="nav-link active" aria-current="page" href="#">
+          <a className="nav-link" aria-current="page" href="#">
             Home
           </a>
         </li>
         <li className="nav-item">
           <a className="nav-link" href="#">
-            Features
+            About
+          </a>
+        </li>
+        <li className="nav-item">
+          <a className="nav-link active" href="#">
+            Shop
           </a>
         </li>
         <li className="nav-item">
           <a className="nav-link" href="#">
-            Pricing
+            Contact
           </a>
         </li>
-        <li className="nav-item">
-          <a className="nav-link disabled" aria-disabled="true">
-            Disabled
-          </a>
-        </li>
+      
       </ul>
     </div>
   </div>
