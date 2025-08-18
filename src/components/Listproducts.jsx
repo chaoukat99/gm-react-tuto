@@ -1,8 +1,12 @@
 import React from 'react'
 import products from '../data/ProductsDb'
+
 import Swal from 'sweetalert2'
 
 function Listproducts() {
+
+
+
 
       function displayAlert(element){
           Swal.fire({
@@ -16,6 +20,8 @@ function Listproducts() {
   return (
     <div  className='col-9 d-flex justify-content-center flex-wrap gap-3'>
          {/* List Products  */}
+
+         <Child tab={products}/>
         {products.map((el,i)=>{
             return (
             

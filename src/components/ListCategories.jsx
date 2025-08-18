@@ -5,6 +5,7 @@ import products from '../data/ProductsDb'
 
 
 function ListCategories() {
+  
     let categories=products.map((el,i)=>el.category)
   return (
 
