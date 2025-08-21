@@ -13,6 +13,6 @@ import ParentCardProduct from './components/ParentCardProduct.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ParentCardProduct />
+    <App />
   </StrictMode>,
 )

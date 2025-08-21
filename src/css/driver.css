@@ -1,0 +1,100 @@
+/* driver-popover.css */
+
+/* Main container */
+.driver-popover {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 50, 120, 0.2);
+  border: 1px solid #e0e6f5;
+  padding: 16px;
+  width: 600px !important;
+
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1a3b6f;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Close button */
+.driver-popover-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1a3b6f;
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  transition: color 0.2s ease-in-out;
+}
+.driver-popover-close-btn:hover {
+  color: #007bff;
+}
+
+/* Arrow */
+.driver-popover-arrow {
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  border: 1px solid #e0e6f5;
+  transform: rotate(45deg);
+  position: absolute;
+}
+.driver-popover-arrow-side-bottom {
+  top: -6px;
+  left: 20px;
+}
+
+/* Title */
+.driver-popover-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0d2d66;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.driver-popover-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #2c4770;
+  margin-bottom: 12px;
+}
+
+/* Footer */
+.driver-popover-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Progress text */
+.driver-popover-progress-text {
+  font-size: 13px;
+  color: #6079a3;
+}
+
+/* Navigation buttons */
+.driver-popover-navigation-btns button {
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 6px;
+  transition: background 0.3s ease-in-out;
+}
+
+.driver-popover-navigation-btns button:hover {
+  background: #0056cc;
+}
+
+.driver-popover-prev-btn.driver-popover-btn-disabled {
+  background: #cfd8e7;
+  cursor: not-allowed;
+  color: #5c6b82;
+}
