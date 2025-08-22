@@ -11,6 +11,16 @@ import Chart3 from "./Chart3"
 import { driver } from "driver.js"
 import "driver.js/dist/driver.css"
 import "./css/driver.css";
+import C1 from "./components/C1"
+import C2 from "./components/C2"
+import C3 from "./components/C3"
+import Mycontext from "./Mycontext"
+import AuthContext from "./AuthContext"
+import Welcome from "./Welcome"
+
+import FruitsContext from "./FruitsContext"
+import Fruit from "./Fruit"
+import Mui from "./Mui"
 
 function App() {
 
@@ -84,6 +94,12 @@ localStorage.setItem("email",btoa("salim@gmail.com"));
  }
 
 
+}
+
+const userConnected={
+  name:"Hassan",
+  email:"hassan@gmail.com",
+  password:"hassan123"
 }
 
   return (
@@ -186,13 +202,41 @@ localStorage.setItem("email",btoa("salim@gmail.com"));
 {/* <Chart/>
 <hr/>
 <Chart2/> */}
+{/*
 <Menu/>
-<h1 className="text-center" id="main-title">Hello this is Main title </h1>
+<h1 className="text-center"
+ id="main-title">Hello this is Main title </h1>
 
 <hr />
 <Chart3/>
 <br/>
 <button onClick={StartTuto}>Start Tuto</button>
+*/}
+
+{/* <Mycontext.Provider value={"Salim"}>
+     <C1/>
+  <C2/>
+     <C3/>
+   
+</Mycontext.Provider> */}
+
+<Menu/>
+{/* <AuthContext.Provider value={userConnected}>
+  
+      <Welcome/>
+      
+
+</AuthContext.Provider> */}
+
+
+
+{/* <FruitsContext.Provider value={["orange","banana"]}>
+       <Fruit/>
+</FruitsContext.Provider> */}
+
+
+<Mui/>
+
 
 </>
    
